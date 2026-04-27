@@ -82,7 +82,6 @@ Svara ENBART med JSON-objektet. Inga förklaringar, ingen markdown.`;
     const message = await client.messages.create({
       model: 'claude-sonnet-4-6',
       max_tokens: 1024,
-      betas: isPdf ? ['pdfs-2024-09-25'] : undefined,
       messages: [
         {
           role: 'user',
